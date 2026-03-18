@@ -1,0 +1,17 @@
+C:\Users\1ap\source\repos\minut\minut\bin\Debug\net8.0-windows\minut.exe
+C:\Users\1ap\source\repos\minut\minut\bin\Debug\net8.0-windows\minut.deps.json
+C:\Users\1ap\source\repos\minut\minut\bin\Debug\net8.0-windows\minut.runtimeconfig.json
+C:\Users\1ap\source\repos\minut\minut\bin\Debug\net8.0-windows\minut.dll
+C:\Users\1ap\source\repos\minut\minut\bin\Debug\net8.0-windows\minut.pdb
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.Form1.resources
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.csproj.GenerateResource.cache
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.AssemblyInfoInputs.cache
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.AssemblyInfo.cs
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.csproj.CoreCompileInputs.cache
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.dll
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\refint\minut.dll
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.pdb
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.genruntimeconfig.cache
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\ref\minut.dll
+C:\Users\1ap\source\repos\minut\minut\obj\Debug\net8.0-windows\minut.minutnik.resources
